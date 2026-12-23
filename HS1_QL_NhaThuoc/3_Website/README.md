@@ -2,6 +2,9 @@
 
 Website quản lý nhà thuốc, viết bằng PHP thuần + MySQL (chạy bằng XAMPP). Đã kiểm thử với MariaDB 10.11 (tương thích MySQL).
 
+## Cách nhanh nhất trên Mac
+Bật MySQL trong XAMPP, rồi bấm đúp `chay_tren_mac.command` (lần đầu: chuột phải → Open). File tự nạp CSDL, mở website và in địa chỉ để mở trên iPhone cùng Wi-Fi. Lưu ý: nó xóa và tạo lại CSDL QL_NhaThuoc. Chưa thử trên Mac thật.
+
 ## Chạy trên máy (XAMPP, Windows/Mac)
 1. Cài XAMPP, bật **Apache** và **MySQL** trong XAMPP Control Panel.
 2. Mở http://localhost/phpmyadmin → tab **SQL** → dán và chạy lần lượt 3 file trong `../2_Database/`:
