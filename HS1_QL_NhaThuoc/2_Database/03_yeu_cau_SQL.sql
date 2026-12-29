@@ -15,7 +15,21 @@ SELECT * FROM HoaDon ORDER BY NgayBan DESC;
 
 -- 4) Bao cao: tinh toan va thong ke  (Thanh vien 1)
 SELECT h.MaHD, SUM(c.SoLuong * c.DonGia) AS TongTienTinhDuoc
-FROM HoaDon h JOIN CT_HoaDon c ON c.MaHD = h.MaHD GROUP BY h.MaHD;
+FROM HoaDon h INNER JOIN CT_HoaDon c ON c.MaHD = h.MaHD GROUP BY h.MaHD;
 SELECT NgayBan, SUM(TongTien) AS DoanhThu FROM HoaDon GROUP BY NgayBan;
 SELECT t.TenThuoc, SUM(l.SoLuongTon) AS TonKho
-FROM Thuoc t JOIN LoThuoc l ON l.MaThuoc = t.MaThuoc GROUP BY t.TenThuoc;
+FROM Thuoc t INNER JOIN LoThuoc l ON l.MaThuoc = t.MaThuoc GROUP BY t.TenThuoc;
+
+-- 5) Cac cau DML theo slide: SELECT ... FROM ... WHERE ... ORDER BY ... INNER JOIN
+-- Liet ke thuoc va ten nhom thuoc, chi lay thuoc gia > 1000, sap xep theo gia giam dan
+SELECT t.TenThuoc, n.TenNhom, t.GiaBan
+FROM Thuoc t INNER JOIN NhomThuoc n ON n.MaNhom = t.MaNhom
+WHERE t.GiaBan > 1000
+ORDER BY t.GiaBan DESC;
+-- Chi tiet hoa don: ngay ban, ten thuoc, so luong
+SELECT h.MaHD, h.NgayBan, t.TenThuoc, c.SoLuong
+FROM HoaDon h INNER JOIN CT_HoaDon c ON c.MaHD = h.MaHD
+              INNER JOIN LoThuoc l ON l.MaLo = c.MaLo
+              INNER JOIN Thuoc t ON t.MaThuoc = l.MaThuoc
+WHERE h.NgayBan >= '2026-11-01'
+ORDER BY h.NgayBan, t.TenThuoc;
