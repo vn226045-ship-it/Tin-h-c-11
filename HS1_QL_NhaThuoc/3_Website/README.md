@@ -3,7 +3,7 @@
 Website quản lý nhà thuốc, viết bằng PHP thuần + MySQL (chạy bằng XAMPP). Đã kiểm thử với MariaDB 10.11 (tương thích MySQL).
 
 ## Cách nhanh nhất trên Mac
-Bật MySQL trong XAMPP, rồi bấm đúp `chay_tren_mac.command` (lần đầu: chuột phải → Open). File tự nạp CSDL, mở website và in địa chỉ để mở trên iPhone cùng Wi-Fi. Lưu ý: nó xóa và tạo lại CSDL QL_NhaThuoc. Chưa thử trên Mac thật.
+Bật MySQL trong XAMPP, rồi bấm đúp `chay_tren_mac.command` (lần đầu: chuột phải → Open). File tự nạp CSDL, mở website và in địa chỉ để mở trên iPhone cùng Wi-Fi. Lưu ý: nó xóa và tạo lại CSDL QL_NhaThuoc. Đã chạy được trên Mac (XAMPP) và xem được trên iPhone cùng Wi-Fi.
 
 ## Chạy trên máy (XAMPP, Windows/Mac)
 1. Cài XAMPP, bật **Apache** và **MySQL** trong XAMPP Control Panel.
@@ -25,7 +25,7 @@ Chạy nhanh không cần Apache (cần PHP): `cd public && php -S localhost:808
 | Báo cáo | Doanh thu theo ngày, tồn kho, lô sắp/đã hết hạn (FEFO), công nợ NCC, thuốc bán chạy | cả nhóm |
 
 ## Đã kiểm thử
-Thêm, sửa, xóa; báo lỗi khi trùng mã hoặc xóa dữ liệu đang được dùng; bán hàng trừ tồn đúng; bán quá tồn bị từ chối và không lưu gì; nhập hàng cộng tồn và công nợ. Ảnh chụp trong thư mục `anh/`.
+Thêm, sửa, xóa; báo lỗi khi trùng mã hoặc xóa dữ liệu đang được dùng; bán hàng trừ tồn đúng; bán quá tồn bị từ chối và không lưu gì; nhập hàng cộng tồn và công nợ. Ảnh chụp trong thư mục `anh/`. Bảng 21 ca kiểm thử có kết quả thật: `../4_Bang_list_prompt_AI/BANG_KIEM_THU.md`.
 
 ## Cấu trúc
 `public/config.php` kết nối + mô tả bảng · `lib.php` hàm chung · `list.php` thêm/sửa/xóa/tìm/sắp xếp cho 6 bảng · `giaodich.php` nhập/bán hàng · `baocao.php` · `style.css`
