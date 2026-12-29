@@ -33,3 +33,32 @@ FROM HoaDon h INNER JOIN CT_HoaDon c ON c.MaHD = h.MaHD
               INNER JOIN Thuoc t ON t.MaThuoc = l.MaThuoc
 WHERE h.NgayBan >= '2026-11-01'
 ORDER BY h.NgayBan, t.TenThuoc;
+
+-- 6) Vi du mau theo slide (bang nhacsi/bannhac -> NhomThuoc/Thuoc)
+-- a) Chon cot MaThuoc, TenThuoc cua cac thuoc co MaNhom = 'N01', sap xep theo ten
+SELECT MaThuoc, TenThuoc
+FROM Thuoc
+WHERE MaNhom = 'N01'
+ORDER BY TenThuoc;
+
+-- b) Lien ket Thuoc voi NhomThuoc theo khoa MaNhom, lay TenThuoc va TenNhom
+SELECT Thuoc.TenThuoc, NhomThuoc.TenNhom
+FROM Thuoc INNER JOIN NhomThuoc
+ON Thuoc.MaNhom = NhomThuoc.MaNhom;
+
+-- c) Them hai dong moi vao bang NhomThuoc
+INSERT INTO NhomThuoc VALUES
+('N04','Tieu hoa','Thuoc da day, tieu hoa'),
+('N05','Ho hap','Thuoc ho, long dam');
+
+-- d) Doi gia tri cot TenNhom thanh 'Tieu hoa - gan mat' o dong co MaNhom = 'N04'
+UPDATE NhomThuoc
+SET TenNhom = 'Tieu hoa - gan mat'
+WHERE MaNhom = 'N04';
+
+-- e) Xoa dong co MaNhom = 'N05' trong bang NhomThuoc
+DELETE FROM NhomThuoc
+WHERE MaNhom = 'N05';
+
+-- Don dep du lieu thu (de chay lai nhieu lan van giong nhau)
+DELETE FROM NhomThuoc WHERE MaNhom = 'N04';
