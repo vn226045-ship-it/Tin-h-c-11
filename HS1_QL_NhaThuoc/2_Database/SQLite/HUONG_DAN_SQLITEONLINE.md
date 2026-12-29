@@ -24,4 +24,4 @@ Trang web giáo viên dùng trên lớp: **https://sqliteonline.com**. Không c�
 
 ## Lưu ý
 - Dữ liệu trên sqliteonline chỉ là tạm thời; tải lại trang có thể mất. Muốn lưu: bấm nút tải xuống (mũi tên xuống) trên thanh công cụ, hoặc cứ giữ file `.sql`.
-- Đã kiểm tra: cả 2 file chạy không lỗi bằng SQLite 3.55 trên máy kiểm thử (11 bảng, 19 câu truy vấn). Chưa thử trực tiếp trên trang sqliteonline.com vì môi trường kiểm thử không mở được trang đó.
+- Đã kiểm tra: cả 2 file đã được chạy thử trực tiếp trên trang sqliteonline.com (chọn SQLite): tạo đủ 11 bảng, chạy lại lần 2 vẫn không lỗi, và các câu SELECT/INNER JOIN trả kết quả đúng.

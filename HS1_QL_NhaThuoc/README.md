@@ -8,7 +8,7 @@
 | Nhữ Đình Thi | Website; yêu cầu SQL 2 (tìm kiếm theo tên, ngày) và 3 (sắp xếp theo tên, ngày) |
 | Hồ Hữu Nguyên Anh | Bảng list prompt AI, kiểm thử, báo cáo |
 
-Lớp: ……………… · Giáo viên: ……………… · Ngày nộp: ………………  *(điền trước khi nộp)*
+Lớp: 11CA5 · Môn: Tin học · Ngày nộp: 20/11/2027
 
 ## 1. Đề tài
 Hệ thống quản lý một nhà thuốc: danh mục thuốc theo nhóm, quản lý **lô thuốc và hạn dùng** (lô hết hạn trước bán trước), nhập hàng từ nhà cung cấp (có công nợ), bán hàng lập hóa đơn (tự trừ tồn kho, chặn bán quá tồn), khách hàng, nhân viên và báo cáo thống kê. Dữ liệu mẫu là **dữ liệu giả**, không có thông tin cá nhân thật.
