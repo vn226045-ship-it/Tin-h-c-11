@@ -92,3 +92,12 @@ CREATE TABLE CT_HoaDon (
   FOREIGN KEY (MaHD) REFERENCES HoaDon(MaHD),
   FOREIGN KEY (MaLo) REFERENCES LoThuoc(MaLo)
 );
+
+-- Vi du theo slide DDL: tao bang truoc, them khoa chinh sau bang ALTER TABLE
+CREATE TABLE GhiChu (
+    MaGC CHAR(4),
+    MaThuoc CHAR(4),
+    NoiDung VARCHAR(128)
+);
+ALTER TABLE GhiChu ADD PRIMARY KEY (MaGC);
+ALTER TABLE GhiChu ADD FOREIGN KEY (MaThuoc) REFERENCES Thuoc(MaThuoc);
